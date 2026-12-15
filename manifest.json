@@ -1,0 +1,11 @@
+{
+  "name": "日本記帳",
+  "short_name": "日本記帳",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6efe2",
+  "theme_color": "#23395d",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
